@@ -1,0 +1,20 @@
+import pandas as pd
+
+
+df1 = pd.DataFrame({
+    'CustomerID': [1, 2, 3],
+    'Name': ['Alice', 'Bob', 'Charlie']
+})
+
+df2 = pd.DataFrame({
+    'CustomerID': [1, 2, 3],
+    'LoyaltyPoints': [200, 150, 300]
+})
+
+print("Dataset 1:\n", df1)
+print("\nDataset 2:\n", df2)
+
+
+merged_df = pd.merge(df1, df2, on='CustomerID')
+
+print("\nAfter Integration (Merged Data):\n", merged_df)
